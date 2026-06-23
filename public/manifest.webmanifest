@@ -1,0 +1,15 @@
+{
+  "name": "NAIROBI COIN FX",
+  "short_name": "NCFX",
+  "description": "Multi-asset trading platform — crypto, forex, commodities, stocks & indices with AI agents, copy trading and bots.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070d",
+  "theme_color": "#f0b90b",
+  "icons": [
+    { "src": "/icons/app-icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
